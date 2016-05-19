@@ -8,4 +8,6 @@ The function is getting tested at the moment.
 * Red:  
 The function doesn´t work.
 * Green:  
-The function is working.
+The function is working.  
+  
+![Seriel View](http://s32.postimg.org/tvv31x5c5/serialpic.png)
